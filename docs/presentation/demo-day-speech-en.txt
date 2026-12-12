@@ -1,0 +1,207 @@
+PROPERTY SEARCH MAP — DEMO DAY SPEECH (ENGLISH, SIMPLE)
+Iceberg Demo Day · 21 December
+File: demo-day.en.html (10 slides)
+Total time: about 4.5 minutes (max 5 minutes)
+
+HOW TO USE
+- SAY = what you say. Short, easy sentences. Use your own words if you like.
+- MENTION = the one or two things you must not forget.
+- Keys: Right arrow / space = next slide, Left arrow = back, F = full screen.
+- Speak slowly. Short pauses are good. Do not read the slide, just talk.
+- "The Tube" = the London metro.
+
+
+======================================================================
+INTRODUCTION  (~15 sec)
+======================================================================
+
+MENTION
+- Your name. One sentence about the project.
+
+SAY
+"Hello everyone! My name is [YOUR NAME].
+Looking for a home online is hard. Many tabs, many filters.
+So I made Property Search Map. You write one sentence, and the app finds your home.
+Let's start."
+
+
+======================================================================
+SLIDE 1 — Cover: "Describe your home. The map finds it."  (~20 sec)
+======================================================================
+
+MENTION
+- Three ideas: one sentence, a live price map, everything in the browser.
+
+SAY
+"This is Property Search Map.
+You describe your home, and the map finds it.
+You write one sentence. The app shows homes in 31 cities in the UK, and it tells you why each home is good for you.
+It all runs in your browser."
+
+
+======================================================================
+SLIDE 2 — Search: "Say goodbye to filter boxes."  (~30 sec)
+======================================================================
+
+MENTION
+- 1 sentence → 6 details → 9 matches.
+- Each detail is a chip you can remove with one click.
+
+SAY
+"Here is a real search.
+The user writes: one bed flat in London, near the Tube, under 2,200 pounds a month.
+The app understands six things: the city, rent, the budget, a flat, one bedroom, and near the Tube.
+Each one is a small chip. If it is wrong, you remove it with one click.
+The app finds nine homes, and every home tells you why it matched."
+
+
+======================================================================
+SLIDE 3 — Product: "Search, map and decision: on one screen."  (~30 sec)
+======================================================================
+
+MENTION
+- Real screenshot. Everything is on one screen.
+- Say the six titles quickly; do not explain every one.
+
+SAY
+"This is the real app. Everything is on one screen.
+You have the search box and the chips. Every card has a reason why it matched.
+On the map, you see the price of each home.
+You can also see where many homes are, and where many people live.
+And you can save homes, write notes, and share your search."
+
+
+======================================================================
+SLIDE 4 — Filters: "36 filters, each in the right place."  (~25 sec)
+======================================================================
+
+MENTION
+- 11 + 16 + 9 = 36. You only see the filters that fit you.
+
+SAY
+"Sometimes you want to be more exact, so there are 36 filters.
+They are in three groups.
+Eleven are for every home, like price and bedrooms.
+Sixteen are only for rent, like pets, or bills included.
+Nine are only for sale, like new build, or service charge.
+So you only see what you need."
+
+
+======================================================================
+SLIDE 5 — Map: "One map, three views."  (~25 sec)
+======================================================================
+
+MENTION
+- Three views: homes, population, listings.
+- These pictures are simple drawings; the real map is in the demo.
+
+SAY
+"The map has three views.
+First, homes. Each home has its price on the map.
+Second, popular areas. You see how many people live in each area.
+Third, listing density. You see where most homes match your search.
+So you can know an area before you move there."
+
+
+======================================================================
+SLIDE 6 — Features: "Every home explains itself."  (~30 sec)
+======================================================================
+
+MENTION
+- "For you" badge, 8% cheaper, Tube 5 min, "Why did it match?".
+- The app never makes things up: unknown = "Not stated".
+- This is a sample card.
+
+SAY
+"Look at this card. It explains itself.
+The 'For you' badge comes from the homes you saved and looked at.
+It is eight percent cheaper than the average in this area.
+The Tube is five minutes away, and a school is nearby.
+The green box tells you why it matched.
+And if the app does not know something, it says 'Not stated'. It never makes things up."
+
+
+======================================================================
+SLIDE 7 — Basket: "Add to basket, compare side by side."  (~25 sec)
+======================================================================
+
+MENTION
+- Heart → table → stars and notes → similar homes.
+- Privacy: everything stays in your browser.
+
+SAY
+"Tap the heart to save a home.
+Then you can compare your homes in one table: price, size, deposit, bills, pets.
+Give each home stars, and write a note. Only you can see it.
+The app also finds what your homes have in common, and suggests similar homes.
+Everything stays in your browser. Nothing is sent anywhere."
+
+
+======================================================================
+SLIDE 8 — Numbers: "A machine that works today."  (~20 sec)
+======================================================================
+
+MENTION
+- The 402 homes are demo data, not real homes.
+- Pause before "zero".
+
+SAY
+"It works today.
+There are 402 demo homes. They are not real, but they are in real neighbourhoods.
+We have 31 cities, from London to Inverness, and 361 areas.
+180 tests pass.
+And zero API keys. You do not need any key to run it."
+
+
+======================================================================
+SLIDE 9 — Impact: "The rules of house hunting are being rewritten."  (~25 sec)
+======================================================================
+
+MENTION
+- Steps 1–3 work today. Step 4 is the next step.
+
+SAY
+"Now, the big idea.
+Search takes minutes, not hours.
+Every home comes with a reason.
+You know an area before you move.
+And the next step: you talk to the app like a friend, and it finds your home.
+The first three steps work today."
+
+
+======================================================================
+SLIDE 10 — Closing: "You are one sentence away."  (~25 sec)
+======================================================================
+
+MENTION
+- Left QR = live demo. Right QR = code on GitHub.
+- Ask people to try it now. Wait 10 seconds. Then thank them.
+
+SAY
+"So, you are one sentence away from your next home.
+Please scan the left code and try it now.
+For example: two bed flat in Hackney, near the Tube, with a garden, under 2,500 pounds a month.
+The right code is the project on GitHub. It is open for everyone.
+Thank you very much! Do you have any questions?"
+
+
+======================================================================
+SHORT ANSWERS FOR QUESTIONS
+======================================================================
+- Are the homes real?
+  "No. They are demo homes. The addresses are made up, but the areas are real."
+- Does it use AI?
+  "Not today. A simple tool in the browser reads your sentence. AI is the next step."
+- Where is my data?
+  "Only in your browser. We send nothing to a server."
+- Does it work outside the UK?
+  "Not yet. Today it is only for the UK."
+- Do I need a key to use it?
+  "No. It is free to run."
+
+
+======================================================================
+TIMING
+======================================================================
+Intro 15s · S1 20s · S2 30s · S3 30s · S4 25s · S5 25s · S6 30s · S7 25s · S8 20s · S9 25s · S10 25s
+Total: about 4 min 30 sec. Do not rush. If you are late, say less on slides 3 and 5.
